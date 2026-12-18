@@ -18,4 +18,4 @@ A full game takes about 30 minutes, and plays on phone or computer.
 
 ## 💬 Feedback is welcome
 
-Played it? Tell me what you think in the comments on the **[Feedback post](https://github.com/MohCamp/the-marketeer/discussions)**: what was fun, what was confusing, what you would add. Every comment helps make the next version better.
+Played it? Tell me what you think in the comments on the **[Feedback post](https://github.com/MohCamp/the-marketeer/issues/1)**: what was fun, what was confusing, what you would add. Every comment helps make the next version better.
